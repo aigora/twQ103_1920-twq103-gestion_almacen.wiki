@@ -37,12 +37,13 @@ Cuando ejecutamos el programa lo primero que aparece es la rutina de seguridad p
 Tanto el usuario como la password se pueden cambiar el programa:
 * '#define USUARIO "UPM"    // usuario se puede cambiar'
 * '#define CLAVE "1234"		//contraseña se puede cambiar'
-
+![password](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/password.png)
 
 Una vez superada la fase de seguridad accedemos al menú principal o de primer nivel, donde nos da acceso a los menús de segundo nivel y la opción de salir de la aplicación. 
+![m principal](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_principal.png)
 
 ## MENÚ ARTÍCULOS:
-
+![m articulos](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_articulos.png)
 ### Opción 10. 
 Inicializar fichero almacén: tras un mensaje de advertencia color rojo (todos las acciones que pueden ser peligrosas para nuestro programa son en color rojo), el programa crea el fichero “almacen.txt”, si esta creado lo borra y lo crea de nuevo con el artículo que nos pide introducir, si no es la primera vez que inicializamos el programa será conveniente hace una copia de seguridad desde el menú 40.-Mantenimiento // 10.-Copia de seguridad, ya que es muy posible que perdamos todos nuestros datos. 
 

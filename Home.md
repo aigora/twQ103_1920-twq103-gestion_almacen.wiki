@@ -34,5 +34,5 @@ Tanto el usuario como la password se pueden cambiar el programa:
 '#define USUARIO "UPM"    // usuario se puede cambiar'
 '#define CLAVE "1234"		//contraseña se puede cambiar'
 
-![](twQ103_1920-twq103-gestion_almacen /imagenes /password.png)
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/password.png)
 

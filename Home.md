@@ -8,6 +8,7 @@ El desarrollo de la aplicación está basado en un diseño modular, es decir peq
 * Definición de los datos/información necesarios (crear la base de datos).
 * Creación de los menús básicos de objetivos.(menú primer y segundo nivel)
 * Creación/programación de las aplicaciones de los menús de segundo nivel.
+
 Resumiendo, la fase práctica de programación ha sido crear una serie de programas que podrían trabajan de forma independiente contra un único fichero donde se guardan los datos, y que han sido unidos en el programa
 
 De una forma muy simple podríamos decir que el programa básicamente es un “Struct” que se guarda en un fichero txt, al cual atacan de forma independiente los distintos procedimientos que hemos creado a partir de los menús de segundo nivel.

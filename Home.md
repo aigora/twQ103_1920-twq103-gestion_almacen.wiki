@@ -73,5 +73,5 @@ Nos guardará un reporte txt y nos indica con que nombre lo hace.
 ### Opción 40.
 Esta opción  nos pide teclear  el código de articulo y el nombre con el que queremos guardar el reporte, al mismo tiempo nos da una sugerencia de con que nombre lo podemos guardar.
 ![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_art1.png)
-https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_art2.png
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_art2.png)
 Con la opción 90 volvemos al menú de primer nivel.

@@ -40,7 +40,7 @@ Tanto el usuario como la password se pueden cambiar el programa:
 ![password](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/password.png)
 
 Una vez superada la fase de seguridad accedemos al menú principal o de primer nivel, donde nos da acceso a los menús de segundo nivel y la opción de salir de la aplicación. 
-![m principal](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_principal.png)
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/menu_prin.png)
 
 ## MENÚ ARTÍCULOS:
 ![m articulos](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_articulos.png)

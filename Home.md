@@ -37,7 +37,7 @@ Cuando ejecutamos el programa lo primero que aparece es la rutina de seguridad p
 Tanto el usuario como la password se pueden cambiar el programa:
 * '#define USUARIO "UPM"    // usuario se puede cambiar'
 * '#define CLAVE "1234"		//contraseña se puede cambiar'
-![password](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/password.png)
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/password.png)
 
 Una vez superada la fase de seguridad accedemos al menú principal o de primer nivel, donde nos da acceso a los menús de segundo nivel y la opción de salir de la aplicación. 
 ![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/menu_prin.png)
@@ -48,7 +48,30 @@ Una vez superada la fase de seguridad accedemos al menú principal o de primer n
 Inicializar fichero almacén: tras un mensaje de advertencia color rojo (todos las acciones que pueden ser peligrosas para nuestro programa son en color rojo), el programa crea el fichero “almacen.txt”, si esta creado lo borra y lo crea de nuevo con el artículo que nos pide introducir, si no es la primera vez que inicializamos el programa será conveniente hace una copia de seguridad desde el menú 40.-Mantenimiento // 10.-Copia de seguridad, ya que es muy posible que perdamos todos nuestros datos. 
 ![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/avisio1.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/alta_art.png)
-
 Una vez que hemos completado la ficha se crea el fichero y ya estamos en condiciones de poder trabajar con nuestra aplicación. 
 ### Opción 20.
 Con esta opción podemos dar de alta artículos, tiene un bucle que nos invita a cargar más de un artículos.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/alta_art_1.png)
+### Opción 30.
+Con esta opción ordenamos nuestro fichero utilizando como índice “código de artículo”.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/ordenar_art.png)
+Con la opción 90 volvemos al menú de primer nivel.
+
+## MENÚ CONSULTAS:
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/menu_consultas.png)
+Este menú nos da acceso básicamente a dos tipos de consulta, una múltiple y otra individual siempre usando campo principal el Código de artículo.
+También nos da la posibilidad de “imprimir” dichas consultas en ficheros de texto, *.txt.
+
+### Opción 10.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/cons_mult.png)
+### Opción 20.
+https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/cons_art.png
+### Opción 30.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_mult1.png)
+Nos guardará un reporte txt y nos indica con que nombre lo hace.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_mult2.png)
+### Opción 40.
+Esta opción  nos pide teclear  el código de articulo y el nombre con el que queremos guardar el reporte, al mismo tiempo nos da una sugerencia de con que nombre lo podemos guardar.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_art1.png)
+https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/imp_cons_art2.png
+Con la opción 90 volvemos al menú de primer nivel.

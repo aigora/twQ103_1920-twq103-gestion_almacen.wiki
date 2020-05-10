@@ -27,10 +27,13 @@ Con el fin de compensar estas carencias hemos ampliado objetivos incluyendo:
 
 # GUÍA DE USO:
 En un principio hemos limitado a 100 elementos el programa, pero puede ser ampliado en cualquier momento.
-'#define NA 100 // Numero máximo de artículos a almacenar de nuestro vector de artículos ***se puede cambiar.'
- Cuando ejecutamos el programa lo primero que aparece es la rutina de seguridad por contraseña, tenemos tres oportunidades y el programa distingue mayúsculas de minúsculas, si lo superamos nos da la bienvenida pasamos al menú principal o de primer nivel de la aplicación, si por el contrario fallamos dará un mensaje de error y saldrá de la aplicación 
+* '#define NA 100 // Numero máximo de artículos a almacenar de nuestro vector de artículos ***se puede cambiar.'
+
+Cuando ejecutamos el programa lo primero que aparece es la rutina de seguridad por contraseña, tenemos tres oportunidades y el programa distingue mayúsculas de minúsculas, si lo superamos nos da la bienvenida pasamos al menú principal o de primer nivel de la aplicación, si por el contrario fallamos dará un mensaje de error y saldrá de la aplicación 
+
 * USUSARIO: UPM
 * PASSWORD: 1234
+
 Tanto el usuario como la password se pueden cambiar el programa:
 * '#define USUARIO "UPM"    // usuario se puede cambiar'
 * '#define CLAVE "1234"		//contraseña se puede cambiar'

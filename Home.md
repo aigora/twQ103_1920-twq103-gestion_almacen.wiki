@@ -42,3 +42,13 @@ Tanto el usuario como la password se pueden cambiar el programa:
 
 Una vez superada la fase de seguridad accedemos al menú principal o de primer nivel, donde nos da acceso a los menús de segundo nivel y la opción de salir de la aplicación. 
 ![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_principal.png)
+## MENÚ ARTÍCULOS:
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/m_articulos.png)
+### Opción 10. 
+Inicializar fichero almacén: tras un mensaje de advertencia color rojo (todos las acciones que pueden ser peligrosas para nuestro programa son en color rojo), el programa crea el fichero “almacen.txt”, si esta creado lo borra y lo crea de nuevo con el artículo que nos pide introducir, si no es la primera vez que inicializamos el programa será conveniente hace una copia de seguridad desde el menú 40.-Mantenimiento // 10.-Copia de seguridad, ya que es muy posible que perdamos todos nuestros datos. 
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/peligro1.png)
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/alta_art.png)
+Una vez que hemos completado la ficha se crea el fichero y ya estamos en condiciones de poder trabajar con nuestra aplicación. 
+### Opción 20.
+Con esta opción podemos dar de alta artículos, tiene un bucle que nos invita a cargar más de un artículos.
+![](https://github.com/aigora/twQ103_1920-twq103-gestion_almacen/blob/master/imagenes/alta_art.png)

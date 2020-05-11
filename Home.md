@@ -135,7 +135,7 @@ Genera un fichero txt y dos indica el nombre que le ha puesto.
 
 Con la opción 90 regresamos al menú de primer nivel.
 
-## -MENÚ MANTENIMIENTO
+## MENÚ MANTENIMIENTO.
 
 En este menú tenemos una serie de opciones que nos permiten realizar el mantenimiento básico de nuestra aplicación.
 
